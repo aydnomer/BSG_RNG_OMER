@@ -1,0 +1,17 @@
+ALGORITMA CollatzGenerator
+    GİRDİ: Seed (Tam Sayı)
+    ÇIKTI: Rastgele Sayı
+
+    EĞER Seed <= 0 İSE HATA FIRLAT
+
+    DÖNGÜ (Her sayı isteğinde):
+        EĞER (Seed MOD 2 == 0) İSE
+            Seed = Seed / 2
+        DEĞİLSE
+            Seed = (3 * Seed) + 1
+        
+        EĞER (Seed == 1) İSE
+            // Döngüye girmeyi önlemek için Seed'i değiştir
+            Seed = SISTEM_ZAMANI VEYA RASTGELE_TUZ
+        
+        DÖNDÜR (Seed MOD ARALIK)

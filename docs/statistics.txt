@@ -1,0 +1,10 @@
+TEST RAPORU: 10.000 Sayı Üretimi
+
+Analiz:
+- Seed: 1923
+- Tekrar Eden Örüntü Sıklığı: Yüksek
+- Ortalama Dağılım: Homojen değil (Sayılar belirli aralıklarda kümeleniyor)
+
+Sonuç:
+Collatz algoritması sayıları hızla büyütüp küçültebildiği için kısa vadede "kaotik" görünse de,
+uzun vadede 4-2-1 döngüsüne girme eğilimi nedeniyle istatistiksel rastgelelik testlerinden (NIST, Diehard) geçemez.
