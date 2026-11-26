@@ -25,3 +25,22 @@ Bunun nedenleri:
 * **Tahmin Edilebilirlik:** Formül basittir ve tersine mühendislik ile çözülebilir.
 
 Bu çalışma, modern şifreleme sistemlerinde neden karmaşık ve öngörülemez (Non-deterministic) üreteçlere ihtiyaç duyulduğunu kanıtlar niteliktedir.
+
+## Çalıştırma
+
+[Node.js](https://nodejs.org) yüklüyse:
+
+```bash
+node rng.js
+```
+
+Seed `12345` ile 0-100 aralığında ilk 5 sayıyı yazdırır. Farklı bir dizi görmek için `rng.js` içindeki `seed` değerini değiştir.
+
+## Dosyalar
+
+| Dosya | İçerik |
+|---|---|
+| [`rng.js`](rng.js) | `CollatzRNG` sınıfı ve küçük bir test |
+| [`docs/pseudocode.txt`](docs/pseudocode.txt) | Algoritmanın sözde kodu |
+| [`docs/diagram.txt`](docs/diagram.txt) | Akış diyagramı |
+| [`docs/statistics.txt`](docs/statistics.txt) | 10.000 sayı üretiminin test raporu |
